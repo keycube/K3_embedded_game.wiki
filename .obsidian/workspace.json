@@ -1,0 +1,183 @@
+{
+  "main": {
+    "id": "69a649c54ec15793",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6c4613a1695aa48",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b6a7c0f31127a833",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "K3 Embedded Game.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "K3 Embedded Game"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4a45dc791911d053",
+    "type": "split",
+    "children": [
+      {
+        "id": "387e65e7256cbacc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c5887f9a00ea23a4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "86896013bd27c64b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "86aaff2843a9cedf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Signet"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "337a9dd11a3fca42",
+    "type": "split",
+    "children": [
+      {
+        "id": "f99051de61f13917",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "054e92cee09cc1d7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "K3 Embedded Game.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétrolien pour K3 Embedded Game"
+            }
+          },
+          {
+            "id": "d68f6a65af9bbdbf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "K3 Embedded Game.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants de K3 Embedded Game"
+            }
+          },
+          {
+            "id": "bf8d416ac78da329",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "c3553d79f564a705",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "K3 Embedded Game.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan de K3 Embedded Game"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false
+    }
+  },
+  "active": "b6a7c0f31127a833",
+  "lastOpenFiles": [
+    "Prêt.md",
+    "Game ideas.md",
+    "Home.md",
+    "Embeded-K3-game-Wiki.md",
+    "Pasted image 20250519130318.png",
+    "media/Pasted image 20250513185512.png",
+    "media/Pasted image 20250513184744.png",
+    "media",
+    "K3 Embedded Game.md"
+  ]
+}
