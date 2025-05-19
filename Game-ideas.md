@@ -1,4 +1,4 @@
-![[Pasted image 20250513184744.png]]
+![](media/Pasted image 20250513184744.png)
 3D Pong concept
 
 ![[Pasted image 20250513185512.png]]
