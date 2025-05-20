@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Presse papier.md",
+                "file": "Problems encountered and troubleshooting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Presse papier"
+              "title": "Problems encountered and troubleshooting"
             }
           }
         ]
@@ -152,8 +152,8 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
+              "icon": "lucide-file",
+              "title": "Le module complémentaire n'est plus actif."
             }
           }
         ],
@@ -177,6 +177,7 @@
   },
   "active": "bca0389b75e55360",
   "lastOpenFiles": [
+    "Problems encountered and troubleshooting.md",
     "daily life/Comptes quebec france.md",
     "gamedev/Math formulas.md",
     "school/K3/K3 Embedded Game.md",
