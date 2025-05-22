@@ -11,3 +11,5 @@
 * Raspberry Pico 2 W
 * Dupont cables
 * SHARP Display 2.7"
+* Keycube
+* Cable USB A - Micro
