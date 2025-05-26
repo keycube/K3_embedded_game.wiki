@@ -1,4 +1,4 @@
-The game ideas explained below would take place inside the cube. In other words, the screen would virtualize the 5 other faces of the cube as if the cube was hollow and keyboard keys could be seen from the inside of the cube. This "materialist" approach let us use each key with its most intuitive usage by simply letting the player deduce one key functionality with its position in the game. See images below for a better explanation.
+The game ideas explained below would take place inside the cube. In other words, the screen would virtualize the 5 other faces of the cube as if the cube was hollow and keyboard keys could be seen from the inside of the cube. This "materialist" approach lets us use each key based on its position instead of its functionality, as the key setup is quite unusual and would throw off players. See images below for a better explanation.
 ## 3D Pong concept
 
 First idea we got was a "3D pong" (imagined as a solo game, but could easily be extra poled to a multiplayer game).
