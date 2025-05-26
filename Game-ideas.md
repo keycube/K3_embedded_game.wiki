@@ -2,7 +2,7 @@ The game ideas explained below would take place inside the cube. In other words,
 
 ## 3D Pong concept
 
-First idea we got was a "3D Pong" (imagined as a solo game, but could easily be extra poled to a multiplayer game).
+The first idea we had was "3D Pong" (imagined as a solo game, but could easily be extra poled to a multiplayer game).
 In this game, a ball would bounce inside the K3, and the player is tasked with keeping it in-bounds. In order to do that, whenever the ball is about to hit one of the cube's surfaces, the player must predict which tile it would hit, and press the corresponding key on the K3. Then, the tile will appear to be pushed inwards, allowing the ball to collide with it and keep going.
 
 Since the game takes place inside of a cube, the ball trajectory would be three-dimensional, but most of its velocity would tend to be parallel to the game's screen, in order to simplify game reading.
