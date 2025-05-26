@@ -4,8 +4,8 @@ All the fixes listed have been tested on a Raspberry Pi PICO 2 W, with CircuitPy
 ### PICO is hardly detected by the explorer, and is stuck in read-only
 
 CIRCUITPY Drive does not show in the file explorer, unless waiting for a few minutes, after which it is stuck in read-only mode. Reflashing the ***.uf2*** does not reset the content of the PICO and so the issue persists. 
-[Solution](https://learn.adafruit.com/welcome-to-circuitpython/troubleshooting#circuitpy-drive-issues-2978456)
-Entering safe mode (explained in the solution below), deleting any library, emptying the code.py file and replugging the PICO should fix the problem.
+The solution can be found [here](https://learn.adafruit.com/welcome-to-circuitpython/troubleshooting#circuitpy-drive-issues-2978456).
+In short, entering safe mode (explained in the solution below), deleting any library, emptying the code.py file and replugging the PICO should fix the problem.
 
 <details>
   <summary>Copy-pasted Solution from learn.adafruit.com</summary>
