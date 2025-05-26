@@ -1,4 +1,4 @@
-Firstly, you need to download CircuitPython for raspberry pi PICO 2 W (any other version would not work) and flash it to your Pico.
+Firstly, you need to download CircuitPython for Raspberry Pi PICO 2 W (any other version would not work) and flash it to your Pico.
 Circuit Python can be found [here](https://adafruit-circuit-python.s3.amazonaws.com/index.html?prefix=bin/raspberry_pi_pico2_w/en_US/ ) , at the moment of writing, we use the latest alpha available, which is https://adafruit-circuit-python.s3.amazonaws.com/bin/raspberry_pi_pico2_w/en_US/adafruit-circuitpython-raspberry_pi_pico2_w-en_US-10.0.0-alpha.6.uf2.
 This needs to be at least the 10.x.x version in order to be compatible with some libraries.
 
