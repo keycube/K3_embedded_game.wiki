@@ -179,3 +179,5 @@ while True:
         pico_ser.write((line + "\r\n").encode("utf-8"))
 ```
 </details>
+
+More details on the solution can be found in this [[wiki section|How to setup Raspberry Pi PICO 2 with CircuitPython and screen#Receive Input from the K3 to the Pico Through a Computer]].
