@@ -16,7 +16,7 @@ If you need to connect the pins differently, please use [this guide](https://ran
 | GP11     | MOSI         |
 Please refer to this [image](https://components101.com/sites/default/files/component_pin/Raspberry%20Pi-Pico-W-pinout.png) if you don't have pin label on your Pico.
 
-## Receive Input from the K3 to the Pico Through a Computer
+# Receive Input from the K3 to the Pico Through a Computer
 
 At the moment we began this project, the screen was not embedded in the K3 yet. We had on one side the Keycube with its onboard sending input via USB to the PC, and on the other side the Raspberry Pi Pico with screen, connected to the PC via a REPL. We had to link both systems in order to reproduce game-like conditions.
 
@@ -87,3 +87,31 @@ No special lib was required on the pico.
 The complete setup can be found in the *stdin printer* example.
 
 The puTTY setup is not used in final one, but still useful to simulate k3 input through a console to the pico. 
+
+# Save files on PICO's storage
+
+Logging files directly on the Raspberry pi Pico is quite easy. This [guide](https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage) explain it all, but here's a summary made for the PICO :
+##### Read only mode:
+
+In order to be able to write from the Pico to its own storage, you need to mount it in read only mode. This mode blocks the computer to write Pico's files in order to prevent issues with both writing at the same time.
+This can be done by adding `boot.py` at the root file.
+
+``` python
+import board
+import digitalio
+import storage
+
+button = digitalio.DigitalInOut(board.GP16)
+
+button.direction = digitalio.Direction.INPUT
+button.pull = digitalio.Pull.UP
+
+# If the button pin (GP16) is connected to the ground during PICO's connection to the
+# computer (after the led's 3 blinks), the PICO can now write to its storage and the
+# computer will be in read only mode.
+storage.remount("/", readonly= not button.value)
+```
+
+But since this code only executes when the PICO is plugged in the computer, we need a way to choose at this moment whether we want to be able to write from the computer or the Pico. A bothering issue appear when the PICO is mounted as Read only whenever you connect it to the computer, which means the only way to edit its content is by remounting it in safe mode.
+
+To prevent this, we connect a pin (here GP16, but can be any free GP pin). to a button linked to the ground. This way, if we press the button during Pico's connection (must be held until the 3 blinks are finished), the pico enters read only and wan write on its own storage. If we prefer writing from the PC for faster code iteration, simply keep the button not pressed during connection.

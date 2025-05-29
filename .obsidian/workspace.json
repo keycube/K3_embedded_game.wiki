@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Game-ideas.md",
+                "file": "How-to-setup-Raspberry-Pi-PICO-2-with-CircuitPython-and-screen.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Game-ideas"
+              "title": "How-to-setup-Raspberry-Pi-PICO-2-with-CircuitPython-and-screen"
             }
           }
         ]
@@ -177,10 +177,12 @@
   },
   "active": "bca0389b75e55360",
   "lastOpenFiles": [
+    "K3-Embedded-Game.md",
+    "Game-ideas.md",
+    "Home.md",
+    "Problems-encountered-and-troubleshooting.md",
     "K3 Embedded Game.md",
     "Setup Raspberry pi PICO 2 with circuit python and screen.md",
-    "Home.md",
-    "Game-ideas.md",
     "Problems encountered and troubleshooting.md",
     "Prêt.md",
     "Embeded-K3-game-Wiki.md",
@@ -213,9 +215,7 @@
     "zzz_media/vc5-300x196.jpg",
     "zzz_media/tariff-odan-20230601.pdf",
     "zzz_media/Pasted image 20250412143831.png",
-    "gamedev/Unreal/Pro tips.md",
     "zzz_media/2361_setouchi_2407.gif",
-    "gamedev/Stage.md",
     "Sans titre",
     "zzz_media",
     "setup",
