@@ -90,11 +90,11 @@ The puTTY setup is not used in final one, but still useful to simulate k3 input 
 
 # Save files on PICO's storage
 
-Logging files directly on the Raspberry pi Pico is quite easy. This [guide](https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage) explain it all, but here's a summary made for the PICO :
-##### Read only mode:
+Logging files directly on the Raspberry pi Pico is quite easy. This [guide](https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage) explains it all, but here's a summary made for the PICO :
+##### Read-only mode:
 
-In order to be able to write from the Pico to its own storage, you need to mount it in read only mode. This mode blocks the computer to write Pico's files in order to prevent issues with both writing at the same time.
-This can be done by adding `boot.py` at the root file.
+In order to be able to write from the Pico to its own storage, you need to mount it in read-only mode. This mode blocks the computer to write Pico's files in order to prevent issues with both writing at the same time.
+This can be done by adding `boot.py` at the root folder.
 
 ``` python
 import board
@@ -108,10 +108,10 @@ button.pull = digitalio.Pull.UP
 
 # If the button pin (GP16) is connected to the ground during PICO's connection to the
 # computer (after the led's 3 blinks), the PICO can now write to its storage and the
-# computer will be in read only mode.
+# computer will be in read-only mode.
 storage.remount("/", readonly= not button.value)
 ```
 
-But since this code only executes when the PICO is plugged in the computer, we need a way to choose at this moment whether we want to be able to write from the computer or the Pico. A bothering issue appear when the PICO is mounted as Read only whenever you connect it to the computer, which means the only way to edit its content is by remounting it in safe mode.
+Since this code only executes when the PICO is plugged in the computer, and not when code.py is reloaded, we need a way to manually toggle on or off the read-only mode. An inconvenience appears : the PICO enters read-only whenever you connect it to the computer, which means the only way to edit its contents is by remounting it in safe mode.
 
-To prevent this, we connect a pin (here GP16, but can be any free GP pin). to a button linked to the ground. This way, if we press the button during Pico's connection (must be held until the 3 blinks are finished), the pico enters read only and wan write on its own storage. If we prefer writing from the PC for faster code iteration, simply keep the button not pressed during connection.
+To prevent this, we must connect a pin (in this case GP16, but it can be any free GP pin) to a button wired to the ground. This way, if we press the button during PICO's initialisation (must be held until the 3 blinks are finished), the PICO enters read-only and can write on its own storage. If we want to write code from the PC for faster code iteration, don't press the button during initialisation.
