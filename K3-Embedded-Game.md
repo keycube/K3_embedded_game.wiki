@@ -23,3 +23,7 @@
 ## Graphical library
 
 The graphical library used by CircuitPython is **displayio**. It handles bitmaps, which can be generated from code or loaded from the disk. It works with a hierarchy of groups system. [Documentation can be found here.](https://learn.adafruit.com/circuitpython-display-support-using-displayio/introduction)
+
+
+
+
