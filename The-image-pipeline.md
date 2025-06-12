@@ -20,7 +20,7 @@ First you need a program which can edit .svg files. [Inkscape](https://inkscape.
 
 When you edit the svg file, you need to configure what will be exported and how. For this, open the `Layer and Object` tab.
 
-![[Pasted image 20250612085611.png]]
+![Pasted image 20250612085611](https://github.com/user-attachments/assets/2b0e1fdd-c75c-4b9a-ac79-3ed21a535bb9)
 
 In this menu, you can see the hierarchy of every shape present in the svg file. 
 One key feature of the svg format is to group different shapes. For this you can use the keyboard shortcuts `ctrl + G` to group selected shapes, or `ctrl + shift + G` to ungroup them. Doing so will simulate that each in the group will act as on big shape. In the hierarchy, it appears as a folder containing all the shapes in the group. You can group a group as many times as you like, and it behaves exactly like any folder system on a computer.
