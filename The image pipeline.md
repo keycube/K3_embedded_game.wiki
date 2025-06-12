@@ -1,0 +1,51 @@
+#### The bitmap problem
+
+At the moment of developing this game, we used a external screen wired (Adafruit Sharp) as a display. This screen has a resolution of 400x280, but is not guaranteed to be the final screen used on the keycube, which means its resolutions may (and will) change in the future.
+
+Since our game is main image based (we mainly draw images on the screen), and those cannot be resize during the game, we had to find a way to adapt the game to any resolution. 
+
+Images used in the game are pixel perfect, which means each pixel on the image is drawn with exactly on physical pixel. This is the best way to achieve crisp looking visuals. If we used images 1.5x too big for our screen, and resized them during the game (which is not possible as far as we know), visual artefact would appear on the images, since there is no way to use antialiasing on a 1bit color display. 
+
+The solution found was to create images for each screen resolution. However, these images must be hand drawn to fit our game, so there is no way for us to redraw the whole bundle of image each time the screen resolution changes. 
+
+#### The vector image
+
+Rather than drawing directly bitmap from our game, we would use a vector image as a template, which will be then export to the desired resolution of the screen. This means we only have to edit the vector image in order to modify the appearance of the game. We will use *.svg* file for this.
+
+## How to use the SVG pipeline
+
+### 1. Edit the SVG file
+
+First you need a program which can edit .svg files. [Inkscape](https://inkscape.org/) is a good choice as it is a FOSS, and as powerful as other tools. If you want to learn more about using Inkscape, here's a great [youtube channel](https://www.youtube.com/@LogosByNick) for that.
+
+When you edit the svg file, you need to configure what will be exported and how. For this, open the `Layer and Object` tab.
+
+![[Pasted image 20250612085611.png]]
+
+In this menu, you can see the hierarchy of every shape present in the svg file. 
+One key feature of the svg format is to group different shapes. For this you can use the keyboard shortcuts `ctrl + G` to group selected shapes, or `ctrl + shift + G` to ungroup them. Doing so will simulate that each in the group will act as on big shape. In the hierarchy, it appears as a folder containing all the shapes in the group. You can group a group as many times as you like, and it behaves exactly like any folder system on a computer.
+
+The group feature is used to tell what shapes we want to export as images. Indeed, any group directly placed on the root of the hierarchy will be exported, if its name is prefixed by a underscore `_`. Note that each group will produce a different image, containing only what is inside this group. Subgroups are not considered for exportation, they behave just like content of their parent group.
+
+### 2. Required python packages for the pipeline
+
+Here's are the dependencies used in the python script :
+```
+pip install cairosvg pillow lxml
+```
+
+Note that *cairosvg* needs a access to a library to work. If you are on windows, this can be quite troublesome to make it work. After some unsuccessful research, we decided to use a linux VM to make it work more easily. In either case, you need to add the library location in your path environnement variable.
+
+### 3. The export script
+
+Each exported group will receive these operations : 
+- Saved as a intermediate SVG file in the folder *split_svg*
+- Rasterization according to the reference resolution in the python script. Note that each rendered shape is relative to the SVG canvas' size (the page background). 
+- Rendered in grayscale
+- Quantized to black and white with dithering to simulate intermediate colors.
+- Transparent area colored to pure red.
+- Cropped to the minimum size.
+- Saved as .bmp in the *export* folder
+
+In addition, a *positions.txt* file will be generated, containing positions the top left corner of each group on the canvas before it was cropped.
+
