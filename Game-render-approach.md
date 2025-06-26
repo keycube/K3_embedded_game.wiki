@@ -1,8 +1,8 @@
 
 For our game, we chose to display a 3D perspective of a cube seen from the inside. 
 Since it's a rather simple shape to draw, we considered two approach :
-- Use pre drawn bitmaps to display shapes.
-- Create render on-the-go by drawing shapes (primitives)
+- [x] Use pre drawn bitmaps to display shapes.
+- [ ] Create render on-the-go by drawing shapes (primitives)
   
 ### Using bitmaps
 
