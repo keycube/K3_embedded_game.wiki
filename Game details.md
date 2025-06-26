@@ -31,3 +31,8 @@ An end game screen would appear after the player lost their 3 lives, since the g
 The game would also prompt the player for a name to display inside the leaderboard.
 
 Two choices will be available at this point : restart the game or go back to the menu.
+
+### Game transitions
+
+Since we have images for each tile covering the screen, we would use them to create a transition when launching the game from the main menu. Namely, each tile would appear one after the other in a spiral fashion, creating a nice transition effect.
+

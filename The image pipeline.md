@@ -38,7 +38,7 @@ Note that *cairosvg* needs a access to a library to work. If you are on windows,
 
 ### 3. The export script
 
-Each exported group will receive these operations : 
+Each exported group (prefixed with a `_`) will receive these operations : 
 - Saved as a intermediate SVG file in the folder *split_svg*
 - Rasterization according to the reference resolution in the python script. Note that each rendered shape is relative to the SVG canvas' size (the page background). 
 - Rendered in grayscale
@@ -47,5 +47,77 @@ Each exported group will receive these operations :
 - Cropped to the minimum size.
 - Saved as .bmp in the *export* folder
 
-In addition, a *positions.txt* file will be generated, containing positions the top left corner of each group on the canvas before it was cropped.
+### 4. The position file
 
+In addition, a *positions.txt* file will be generated, containing positions the top left corner of each group on the canvas before it was cropped.
+#### Layers
+
+If a group is placed inside a layer inside the SVG file, the output file will be placed in a subfolder named according to that layer. In addition, each layer logs a header inside the *positions.txt* file, followed by the position of each sprite placed in this generated subfolder.
+
+Exemple : 
+
+![[Pasted image 20250625231628.png]]
+The above SVG hierarchy will result with these entries inside the **position.txt** file :
+
+```
+=background
+bg 0 0
+=game
+pause_button 100 100
+warning 150 50
+```
+
+#### Advanced prefixes
+
+Each group can receive an additional prefix to configure what is logged inside this file.
+
+| prefix | name                |
+| ------ | ------------------- |
+| `_`    | Classic sprite mode |
+| `_$`   | Tile mode           |
+| `_!`   | Stamp mode          |
+| `_?`   | Text position mode  |
+
+##### Classic sprite
+
+The minimum prefix for a group to be exported. Will render a cropped sprite and its position will be logged. 
+
+##### Tile mode
+
+Used for similar sprites with light variations. Similar to classic sprite, expect each of them need to be named with a number inside the SVG, in order to be easily retrieved and ordered inside the circuit python program.
+
+Headers containing tiles will be names as such : 
+
+```
+$name_of_the_layer
+0 100 100
+1 170 100
+2 170 170
+...
+```
+
+##### Stamp mode
+
+Used when you want to use the same sprite at different positions. The sprite is rendered only once, even though **it needs to be duplicated inside the SVG**, in order to get the different positions. The svg groups may contains different shapes, only the first encountered will be rendered.
+
+Headers containing stamps will be names as such : 
+
+```
+!name_of_the_layer
+0 100 100
+1 170 100
+2 170 170
+...
+```
+##### Text position mode
+
+Used when you want to mark a position without rendering any sprite. Mainly designed for dynamic text drawn at runtime, but can be used to mark any position. If you need to pass additional argument, such as the text size, place it inside the group name.
+
+Headers containing text positions will be names as such (not affected by layer): 
+```
+?pos_only
+Stext_a 100 100
+Mtext_b 170 100
+Ltext_c 170 170
+...
+```
