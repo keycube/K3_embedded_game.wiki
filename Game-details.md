@@ -1,3 +1,5 @@
+_[TODO - Add images]_
+ 
 ### Game menu :
 
 The game starts on the menu, with 3 options :
