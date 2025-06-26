@@ -56,7 +56,8 @@ If a group is placed inside a layer inside the SVG file, the output file will be
 
 Exemple : 
 
-![[Pasted image 20250625231628.png]]
+![Pasted image 20250625231628](https://github.com/user-attachments/assets/275ea7cb-3d54-45b4-8a91-6370e487ad17)
+
 The above SVG hierarchy will result with these entries inside the **position.txt** file :
 
 ```
