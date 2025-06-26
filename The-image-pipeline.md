@@ -25,7 +25,7 @@ When you edit the svg file, you need to configure what will be exported and how.
 In this menu, you can see the hierarchy of every shape present in the svg file. 
 One key feature of the svg format is to group different shapes. For this you can use the keyboard shortcuts `ctrl + G` to group selected shapes, or `ctrl + shift + G` to ungroup them. Doing so will simulate that each in the group will act as on big shape. In the hierarchy, it appears as a folder containing all the shapes in the group. You can group a group as many times as you like, and it behaves exactly like any folder system on a computer.
 
-The group feature is used to tell what shapes we want to export as images. Indeed, any group directly placed on the root of the hierarchy will be exported, if its name is prefixed by a underscore `_`. Note that each group will produce a different image, containing only what is inside this group. Subgroups are not considered for exportation, they behave just like content of their parent group.
+The group feature is used to tell what shapes we want to export as images. Indeed, any group directly placed on the root of the hierarchy will be exported, if its name is prefixed by a underscore `_`. Note that each group will produce a different image, containing only what is inside this group. Subgroups are not considered for exportation, they behave just like content of their parent group. In addition, the group need not to be hidden in inkscape, otherwise it will render a fully transparent image. Note that it does not affect the layers : its content will be rendered whether it is hidden or not.
 
 ### 2. Required python packages for the pipeline
 
