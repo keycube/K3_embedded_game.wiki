@@ -1,0 +1,4 @@
+- "Highscores" and "Tutorial" menus aren't implemented yet, nor are the menu transitions
+- Score saving functionality doesn't exist yet
+- There is no pause menu for now: currently, the in-game pause button instantly returns to the main menu
+- The in-game score and time displays are currently using hard-coded values: using a different resolution will break their positioning
